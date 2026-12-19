@@ -1,10 +1,8 @@
-# TidySpace — Urban Issue Resolution System
+# TidySpace —Smart Urban Infrastructure Issue Reporting and Resolution System
 
-**Name:** Bachu Sudharshan Reddy
-**Student ID:** 231191101020
+**Name:** K.Siva sankaran
+**Student ID:** 231191101178
 **University:** Dr.M.G.R. Educational and Research Institute (Deemed to be University)
-**Subject:** Architecture & Management of Large Datasets — Assignment 3 (Data Analytics)
-
 ## About
 TidySpace is a web app where citizens report urban problems (potholes, streetlights, garbage,
 water leakage, drainage, electrical hazards, traffic signals). Each report gets a ticket ID and a
