@@ -1,0 +1,15 @@
+{
+  "id": "TS-A1B2C3",
+  "name": "Sample User",
+  "age": "21",
+  "email": "user@example.com",
+  "location": "Chennai, Tamil Nadu",
+  "problemType": { "id": "pothole", "label": "Pothole", "icon": "🕳️" },
+  "description": "Large pothole near the bus stop.",
+  "photo": "data:image/jpeg;base64,...",
+  "status": "pending",
+  "createdAt": 1766000000000,
+  "deadline": 1766003600000,
+  "resolvedAt": null,
+  "resolvedPhoto": null
+}
